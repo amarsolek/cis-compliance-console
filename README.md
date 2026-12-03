@@ -7,7 +7,7 @@ A fleet-wide dashboard that pulls Cisco IOS / NX-OS switch configurations, score
 https://cis-compliance-console-main.onrender.com/
 
 ![status](https://img.shields.io/badge/status-prototype-blue) ![python](https://img.shields.io/badge/python-3.12-blue) ![flask](https://img.shields.io/badge/flask-3.0-black)
-[![CI](https://github.com/<your-org>/<your-repo>/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-org>/<your-repo>/actions/workflows/ci.yml)
+
 
 ---
 
